@@ -1,6 +1,6 @@
 {
   "name": "@metabase/custom-viz-thumbs",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -14,13 +14,13 @@
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
-    "@metabase/custom-viz": "2.0.0",
+    "@metabase/custom-viz": "2.0.2",
     "@types/react": "18.2",
     "@types/react-dom": "18.2",
     "@vitejs/plugin-react": "5.2",
     "prettier": "^3.8.3",
     "typescript": "^6.0.2",
-    "vite": "^8.0.8"
+    "vite": "8.1.7"
   },
   "dependencies": {
     "react": "18.2",
